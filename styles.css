@@ -498,25 +498,6 @@ img, svg, video {
   line-height: 1.65;
 }
 
-.hero-avail {
-  display: flex;
-  align-items: flex-start;
-  gap: 0.5rem;
-  margin-top: 0.9rem;
-  color: #f5efe2;
-  font-size: 0.86rem;
-  font-weight: 800;
-  letter-spacing: 0.01em;
-  line-height: 1.5;
-}
-
-.hero-avail::before {
-  content: "✦";
-  color: #e9b95a;
-  font-size: 0.8rem;
-  line-height: 1.65;
-}
-
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -613,15 +594,6 @@ img, svg, video {
   font-weight: 700;
   line-height: 1;
   color: var(--ink-fixed);
-}
-
-.profile-role {
-  margin-top: 0.35rem;
-  font-size: 0.66rem;
-  font-weight: 900;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
-  color: var(--red);
 }
 
 .profile-tags {
