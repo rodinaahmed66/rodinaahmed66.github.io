@@ -1004,33 +1004,7 @@ img, svg, video {
   text-underline-offset: 7px;
 }
 
-/* ============ About ============ */
-.about-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(17rem, 0.85fr);
-  gap: clamp(2rem, 5vw, 4.5rem);
-  margin-top: 1.8rem;
-  align-items: start;
-}
-
-.about-copy {
-  display: grid;
-  gap: 1.05rem;
-  max-width: 44rem;
-}
-
-.about-copy p {
-  color: var(--ink-soft);
-  font-size: 1.03rem;
-  line-height: 1.75;
-}
-
-.about-copy .section-title {
-  margin-bottom: 0.35rem;
-}
-
 /* Paper cards */
-.facts-card,
 .side-card {
   position: relative;
   background-color: var(--paper);
@@ -1044,12 +1018,6 @@ img, svg, video {
   box-shadow: 7px 7px 0 var(--shadow-card);
 }
 
-.facts-card {
-  padding: 2.5rem 1.4rem 1.4rem;
-  transform: rotate(1deg);
-}
-
-.facts-card::before,
 .side-card::before {
   content: "";
   position: absolute;
@@ -1063,7 +1031,6 @@ img, svg, video {
   transform: translateX(-50%) rotate(-2deg);
 }
 
-.facts-card h3,
 .side-card h3,
 .skill-card h3 {
   font-family: var(--font-hand);
@@ -1072,67 +1039,6 @@ img, svg, video {
   line-height: 1;
   color: var(--red);
   margin-bottom: 0.55rem;
-}
-
-.facts-card h3 {
-  margin-bottom: 0.8rem;
-}
-
-.facts-card dl {
-  display: grid;
-  gap: 0.75rem;
-}
-
-.facts-card dl > div {
-  display: grid;
-  grid-template-columns: 6rem 1fr;
-  gap: 0.7rem;
-  padding-bottom: 0.7rem;
-  border-bottom: 1.5px dashed rgba(33, 29, 25, 0.22);
-}
-
-.facts-card dl > div:last-child {
-  border-bottom: 0;
-  padding-bottom: 0;
-}
-
-.facts-card dt {
-  padding-top: 0.2rem;
-  color: #7a6e5e;
-  font-size: 0.64rem;
-  font-weight: 900;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-
-.facts-card dd {
-  color: var(--ink-fixed);
-  font-size: 0.92rem;
-  font-weight: 700;
-  line-height: 1.45;
-}
-
-/* Lightbulb character */
-.bulb {
-  position: absolute;
-  top: -2rem;
-  right: 1.1rem;
-  width: 3.1rem;
-  height: auto;
-  overflow: visible;
-  animation: bulb-bob 4.6s ease-in-out infinite;
-}
-
-.bulb-rays {
-  transform-box: fill-box;
-  transform-origin: center 62%;
-  animation: bulb-glow 2.4s ease-in-out infinite;
-}
-
-.bulb-eye {
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: blink 4.8s infinite;
 }
 
 /* ============ Projects ============ */
@@ -1768,22 +1674,6 @@ img, svg, video {
   z-index: 2;
 }
 
-.contact-kicker {
-  display: inline-block;
-  margin-bottom: 1rem;
-  padding: 0.28rem 0.7rem;
-  background: var(--red-bright);
-  color: #fff8ec;
-  border: 2px solid var(--ink-fixed);
-  border-radius: 6px 8px 7px 9px;
-  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.5);
-  font-family: var(--font-hand);
-  font-size: 1.4rem;
-  font-weight: 700;
-  line-height: 1;
-  transform: rotate(-2deg);
-}
-
 .contact-card h2 {
   max-width: 34rem;
   color: #fbf6ea;
@@ -1886,7 +1776,6 @@ img, svg, video {
 .js .reveal .project-card,
 .js .reveal .skill-card,
 .js .reveal .timeline-item,
-.js .reveal .facts-card,
 .js .reveal .side-card {
   opacity: 0;
 }
@@ -1894,7 +1783,6 @@ img, svg, video {
 .js .reveal.is-visible .project-card,
 .js .reveal.is-visible .skill-card,
 .js .reveal.is-visible .timeline-item,
-.js .reveal.is-visible .facts-card,
 .js .reveal.is-visible .side-card {
   opacity: 1;
   animation: rise 0.55s ease backwards;
@@ -1920,10 +1808,6 @@ img, svg, video {
 .js .reveal.is-visible .project-card:nth-child(5),
 .js .reveal.is-visible .skill-card:nth-child(5) {
   animation-delay: 0.32s;
-}
-
-.js .reveal.is-visible .facts-card {
-  animation-delay: 0.1s;
 }
 
 .js .reveal.is-visible .side-card {
@@ -2039,28 +1923,6 @@ img, svg, video {
   }
 }
 
-@keyframes bulb-bob {
-  0%, 100% {
-    translate: 0 0;
-    rotate: -3deg;
-  }
-  50% {
-    translate: 0 -6px;
-    rotate: 3deg;
-  }
-}
-
-@keyframes bulb-glow {
-  0%, 100% {
-    opacity: 0.4;
-    transform: scale(0.92);
-  }
-  50% {
-    opacity: 1;
-    transform: scale(1.06);
-  }
-}
-
 @keyframes dash-flow {
   to {
     stroke-dashoffset: -28;
@@ -2114,12 +1976,10 @@ img, svg, video {
     grid-template-columns: minmax(0, 1.05fr) minmax(17rem, 0.85fr);
   }
 
-  .about-grid,
   .experience-grid {
     grid-template-columns: 1fr;
   }
 
-  .facts-card,
   .side-card {
     max-width: 32rem;
   }
@@ -2308,11 +2168,6 @@ img, svg, video {
     border-bottom: 0;
   }
 
-  .facts-card dl > div {
-    grid-template-columns: 1fr;
-    gap: 0.1rem;
-  }
-
   .project-card:hover {
     translate: 0 -3px;
     rotate: 0deg;
@@ -2341,8 +2196,6 @@ img, svg, video {
   .float-chip,
   .avatar::after,
   .pulse-dot::after,
-  .bulb,
-  .bulb-rays,
   .flow-line,
   .scene-ring,
   .orbit-dot,
@@ -2356,7 +2209,6 @@ img, svg, video {
   .plane-trail,
   .bot-eye,
   .scene-eye,
-  .bulb-eye,
   .plane-eye {
     animation: none !important;
   }
@@ -2377,7 +2229,6 @@ img, svg, video {
   .js .reveal .project-card,
   .js .reveal .skill-card,
   .js .reveal .timeline-item,
-  .js .reveal .facts-card,
   .js .reveal .side-card {
     opacity: 1;
     transform: none;
