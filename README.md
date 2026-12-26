@@ -18,7 +18,7 @@ You can also just double-click `index.html`.
 
 - `index.html` — all page content, plus the animated SVG characters/scenes
 - `styles.css` — design (sketchbook collage style, light "Paper" / dark "Night" theme, responsive)
-- `script.js` — theme toggle, mobile menu, scroll progress, count-up numbers, scroll reveal, demo video play/pause
+- `script.js` — theme toggle, mobile menu, scroll progress, scroll reveal, demo video play/pause
 - `assets/Rodina_Ahmed.pdf` — public CV for the "Download CV" button (phone number removed; the full CV with phone stays in `~/job-hunter/resumes/`)
 - `assets/demos/masri.mp4`, `sentiment.mp4`, `asl.mp4` — compressed, muted demo videos from the project READMEs (~2.4 MB total)
 - `favicon.svg` — crimson "RA" tab icon

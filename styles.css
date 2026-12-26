@@ -1085,45 +1085,6 @@ img, svg, video {
   line-height: 0.98;
 }
 
-.project-body > p {
-  color: var(--ink-fixed-soft);
-  font-size: 0.93rem;
-  font-weight: 500;
-  line-height: 1.62;
-}
-
-.metrics {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem 1.5rem;
-  margin-top: 0.1rem;
-}
-
-.metrics li {
-  display: grid;
-  gap: 0.02rem;
-}
-
-.metrics strong {
-  color: var(--red);
-  font-family: var(--font-hand);
-  font-size: 1.72rem;
-  font-weight: 700;
-  line-height: 1;
-  font-variant-numeric: tabular-nums;
-}
-
-.metrics li > span {
-  color: var(--ink-fixed-faint);
-  font-size: 0.74rem;
-  font-weight: 600;
-  line-height: 1.35;
-}
-
-.count {
-  font-variant-numeric: tabular-nums;
-}
-
 .stack {
   display: flex;
   flex-wrap: wrap;
